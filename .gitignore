@@ -1,0 +1,4 @@
+*.key
+*.secret
+*.tmp-*
+.DS_Store
