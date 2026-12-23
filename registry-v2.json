@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "sourceId": "kindred-encrypted-v2",
+  "revision": 1,
+  "expiresAt": "2027-03-23T07:14:25.598Z",
+  "catalogBlob": {
+    "resourceId": "blob-bb1187d0-bf0e-4d0a-80ca-e4e737ffde55.enc",
+    "sha256": "437c6f1e9700ead5f92c5ac61cf6d37bf370dd93f705eceb0cd500e9cff64b79",
+    "size": 1027,
+    "nonceB64": "OMryWNTB08QfEvMe",
+    "envelopes": [
+      {
+        "deviceId": "bench-macos-primary",
+        "epkB64": "rS3DNhFDoJMDEScEcNapL8kbvEcoiz3Md9e90GkbUTs=",
+        "nonceB64": "XFo09SFxheG93Y1D",
+        "wrappedKeyB64": "40p7P9jAqKfdlNKoM83W+vv9eBRu6DLBXvIBHmzxlHw2gmwtMjvDpBPSGyCQ6xsX"
+      },
+      {
+        "deviceId": "recovery-offline-01",
+        "epkB64": "RD9fIecPfB5jbjPfGipH6bwByiF/ZfMKNIZ/mp0cCFc=",
+        "nonceB64": "CcfF8VD21633657Z",
+        "wrappedKeyB64": "SQiBD8CL7N1RnsnZ/7M5kTh35mq0Jrfwb70G0e1KLyCIcJ+Jau3jGQlNs/Eqmvyp"
+      }
+    ]
+  },
+  "signatureB64": "rTSstFYUrPJvylGzLrc/kMLTrrQVgP3AxdD6Ph+RK11UyRAS58COrgKPOQKLBu5tqID4OwVMzt0LIAGYEfxgAg=="
+}
