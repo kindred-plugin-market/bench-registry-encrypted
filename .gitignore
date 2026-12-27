@@ -2,3 +2,15 @@
 *.secret
 *.tmp-*
 .DS_Store
+
+# Explicitly allow only publisher code, instructions and signed pointers.
+/*
+!/.gitignore
+!/README.md
+!/registry-v2.json
+!/channel.json
+!/publisher/
+/publisher/*
+!/publisher/*.py
+!/publisher/*.mjs
+!/publisher/Signer.swift

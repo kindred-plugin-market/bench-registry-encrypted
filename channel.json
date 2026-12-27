@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "sourceId": "bench-center-v1",
+  "revision": 1,
+  "expiresAt": "2027-03-27T03:17:34.468Z",
+  "catalogBlob": {
+    "resourceId": "dc48c2e2fb59dfa8451e52c6c5c88d83bfde82fd5146d4cde39017de922196d2",
+    "sha256": "4157535094b5487eaecc5e80b4f4a4a0e518ff2db993e67590300592672d3b72",
+    "size": 66757,
+    "nonceB64": "8sHzTvQpVF001GLG",
+    "envelopes": [
+      {
+        "deviceId": "ef842bf9d80f79df265511c35b8eb6c5fbc60541067ffa8b0bbb0bfaae084ac3",
+        "epkB64": "Tl23dEULZrhlUS9YrHgx8gfzLcPNXlyTUXPfeIogoV0=",
+        "nonceB64": "+wXpDOVr0w0Au2UO",
+        "wrappedKeyB64": "bnWa0LA0r6l1iR3VoeApXPIN2zlAE7aeVgkT7pOlE2yulRgL8SlQoUfpZN15PS/B"
+      }
+    ]
+  },
+  "signatureB64": "wn+TosJcYD9PWLFqD70Q/Azb3KNffnFgA14stECU+WrJOJyzBBzzcwhKLvEzublonkuf0zhJkU7t6TuRWeAeCA=="
+}
