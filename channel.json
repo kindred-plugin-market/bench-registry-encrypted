@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
   "sourceId": "bench-center-v1",
-  "revision": 1,
-  "expiresAt": "2027-03-27T03:17:34.468Z",
+  "revision": 2,
+  "expiresAt": "2027-03-27T03:40:18.552Z",
   "catalogBlob": {
-    "resourceId": "dc48c2e2fb59dfa8451e52c6c5c88d83bfde82fd5146d4cde39017de922196d2",
-    "sha256": "4157535094b5487eaecc5e80b4f4a4a0e518ff2db993e67590300592672d3b72",
-    "size": 66757,
-    "nonceB64": "8sHzTvQpVF001GLG",
+    "resourceId": "b06107b16189619f575ad41335c07d8253208f00e83d7d538792ab78b493a910",
+    "sha256": "9442d24a0629353f72233513cd38e9ca8a91f74ec2a7126cccb92917921a3b37",
+    "size": 66727,
+    "nonceB64": "KP1PbYQGy8ZTnUr7",
     "envelopes": [
       {
         "deviceId": "ef842bf9d80f79df265511c35b8eb6c5fbc60541067ffa8b0bbb0bfaae084ac3",
-        "epkB64": "Tl23dEULZrhlUS9YrHgx8gfzLcPNXlyTUXPfeIogoV0=",
-        "nonceB64": "+wXpDOVr0w0Au2UO",
-        "wrappedKeyB64": "bnWa0LA0r6l1iR3VoeApXPIN2zlAE7aeVgkT7pOlE2yulRgL8SlQoUfpZN15PS/B"
+        "epkB64": "f0/kc9J70c9oaw2sVZ7B4gQxub3mwRSXIVhMRoiOYFk=",
+        "nonceB64": "Jsg0VhRkWH80SfiS",
+        "wrappedKeyB64": "RExeopJdr7fNlFOF46xohoBxgA5OOvu9k4ZY+Sr+Vz7ZKO0HT16vFd6N5NoyKc7d"
       }
     ]
   },
-  "signatureB64": "wn+TosJcYD9PWLFqD70Q/Azb3KNffnFgA14stECU+WrJOJyzBBzzcwhKLvEzublonkuf0zhJkU7t6TuRWeAeCA=="
+  "signatureB64": "pj4m+uXuWc7lFAj6bPt+yPvE6vZAciNm8QZw6iiAG/aJJWrWHwz+Vn6HMNKVl+JGGS9do1oue13Q2LSx1bpXAQ=="
 }
